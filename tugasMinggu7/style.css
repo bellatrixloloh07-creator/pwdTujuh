@@ -1,0 +1,85 @@
+body {
+  font-family: "Trebuchet MS", Arial, sans-serif;
+  background-color: #ffffff;
+  color: #000000;
+  margin: 20px auto;
+  padding: 10px;
+  text-align: center; 
+}
+
+h1 {
+  font-size: 22px;
+  color: #303030;
+  text-align: center;
+  margin: 20px 0;
+}
+
+fieldset {
+  width: 90%;
+  margin: 10px auto;
+  border: 1px solid #dadbba;
+  background-color: #e3a2d5;
+}
+
+#reservationForm {
+  width: 91%;
+  margin: 10px auto;
+  border: 1px solid #dfaaaa;
+  background-color: #546978;
+}
+
+legend {
+  font-weight: bold;
+  color: #333333;
+  font-size: 14px;
+}
+
+p {
+  margin: 8px 0;
+  text-align: left;
+  margin-left: 20px;
+  font-size: 13px;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+input[type="date"],
+select {
+  width: 90%;
+  border: 1px solid #999999;
+  padding: 3px;
+  font-size: 13px;
+  margin-top: 3px;
+}
+
+input:focus, select:focus {
+  border-color: #6a6aca;
+  background-color: #f0f8ff;
+}
+
+#submitButton {
+  display: block;
+  margin-left: 30px;
+  padding: 10px 30px;
+  border: 1px solid #000033;
+  background-color: #333366;
+  color: #ffffff;
+  font-size: 13px;
+  cursor: pointer;
+  display: inline-block;
+}
+
+#submitButton:hover {
+  background-color: #439ed6;
+}
+
+input[type="radio"] {
+  margin-right: 5px;
+}
+
+.small-note {
+  font-size: 11px;
+  color: #555555;
+  text-align: center;
+}
